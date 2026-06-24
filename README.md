@@ -2,11 +2,10 @@ Iquomi is an acronym for Intelligent Querying On Managed Infrastructure and its 
 
 These components are
 
-* Data distribution
-* Licensing
-* Authentication, Authorization & Encryption
-* Notifications
-* Scripting / Object Libraries
-* Reporting
+- Data distribution
+- Licensing
+- Authentication, Authorization & Encryption
+- Notifications
+- Scripting / Object Libraries
+- Reporting
 
-Refer to [design](design) folder for more details.
